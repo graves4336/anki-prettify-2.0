@@ -34,7 +34,7 @@ Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettif
   --tag-border: #c1c2c7;
   --tag-border-active: #5a3e8e;
   --cloze-fg: #5a3e8e;
-  --cloze-bg: transparent;
+  --cloze-bg: rgba(90, 62, 142, 0.12);
   --link-fg: #33635c;
   --link-bg: transparent;
   --link-fg-active: #5a3e8e;
@@ -62,7 +62,7 @@ Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettif
   --tag-border: #414868;
   --tag-border-active: #bb9af7;
   --cloze-fg: #bb9af7;
-  --cloze-bg: transparent;
+  --cloze-bg: rgba(187, 154, 247, 0.12);
   --link-fg: #73daca;
   --link-bg: transparent;
   --link-fg-active: #bb9af7;
@@ -118,8 +118,15 @@ html:not(.mobile) .card {
 }
 
 /* -------------------------------------------------- CLOZE */
-.cloze {
+/* Same background on every cloze, asked or not */
+.cloze,
+.cloze-inactive {
   background-color: var(--cloze-bg);
+  border-radius: 0.2em;
+  padding: 0.05em 0.2em;
+}
+
+.cloze {
   color: var(--cloze-fg);
 }
 

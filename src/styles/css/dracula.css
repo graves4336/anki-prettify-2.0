@@ -40,7 +40,7 @@ Links:
   --tag-border: transparent;
   --tag-border-active: #bd93f9;
   --cloze-fg: #8be9fd;
-  --cloze-bg: transparent;
+  --cloze-bg: rgba(139, 233, 253, 0.12);
   --link-fg: #f8f8f2;
   --link-bg: transparent;
   --link-fg-active: #8be9fd;
@@ -96,8 +96,15 @@ html:not(.mobile) .card {
 }
 
 /* -------------------------------------------------- CLOZE */
-.cloze {
+/* Same background on every cloze, asked or not */
+.cloze,
+.cloze-inactive {
   background-color: var(--cloze-bg);
+  border-radius: 0.2em;
+  padding: 0.05em 0.2em;
+}
+
+.cloze {
   color: var(--cloze-fg);
 }
 
@@ -305,10 +312,6 @@ pre {
   font-weight: bold;
 }
 /* -------------------------------------------------- END OF THEME */
-.prettify-tag {
-  font-style: normal;
-}
-
 .prettify-field--back {
   color: var(--text-fg);
 }
