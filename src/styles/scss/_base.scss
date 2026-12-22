@@ -35,7 +35,7 @@
     "tag-border": $border,
     "tag-border-active": $accent,
     "cloze-fg": $cloze,
-    "cloze-bg": transparent,
+    "cloze-bg": rgba($cloze, 0.12),
     "link-fg": $link,
     "link-bg": transparent,
     "link-fg-active": $accent,
@@ -149,8 +149,14 @@
   }
 
   /* -------------------------------------------------- CLOZE */
-  .cloze {
+  /* Same background on every cloze, asked or not */
+  .cloze,
+  .cloze-inactive {
     background-color: var(--cloze-bg);
+    border-radius: 0.2em;
+    padding: 0.05em 0.2em;
+  }
+  .cloze {
     color: var(--cloze-fg);
   }
 

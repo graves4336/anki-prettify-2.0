@@ -40,7 +40,7 @@ $dark: (
   "tag-border": transparent,
   "tag-border-active": $purple,
   "cloze-fg": $cyan,
-  "cloze-bg": transparent,
+  "cloze-bg": rgba($cyan, 0.12),
   "link-fg": $foreground,
   "link-bg": transparent,
   "link-fg-active": $cyan,
@@ -54,10 +54,6 @@ $dark: (
 @include base.theme("Source Sans Pro", "SourceSansPro", $dark: $dark);
 
 // Where Dracula differs from the shared layout
-.prettify-tag {
-  font-style: normal;
-}
-
 .prettify-field--back {
   color: var(--text-fg);
 }

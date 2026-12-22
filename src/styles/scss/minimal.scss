@@ -38,7 +38,7 @@ Links:
   --tag-bg-active: #3333331a;
   --tag-border: transparent;
   --cloze-fg: #348ccb;
-  --cloze-bg: transparent;
+  --cloze-bg: #348ccb1f;
   --link-fg: #2a70a2;
   --link-bg: transparent;
   --link-fg-active: #2f7eb6;
@@ -65,7 +65,7 @@ Links:
   --tag-bg-active: #ffffff1f;
   --tag-border: transparent;
   --cloze-fg: #99ebff;
-  --cloze-bg: transparent;
+  --cloze-bg: #99ebff1f;
   --link-fg: #5da3d5;
   --link-bg: transparent;
   --link-fg-active: #71afda;
@@ -127,8 +127,14 @@ Links:
 }
 
 /* -------------------------------------------------- CLOZE */
-.cloze {
+/* Same background on every cloze, asked or not */
+.cloze,
+.cloze-inactive {
   background-color: var(--cloze-bg);
+  border-radius: 0.2em;
+  padding: 0.05em 0.2em;
+}
+.cloze {
   color: var(--cloze-fg);
 }
 
@@ -171,6 +177,7 @@ Links:
   display: inline;
   font-size: var(--font-size-small);
   font-family: var(--font-family);
+  font-style: italic;
   margin: 0 0.5em 0.5em 0;
   padding: 0.25em;
   transition: all 0.25s;
