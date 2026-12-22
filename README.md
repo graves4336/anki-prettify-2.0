@@ -24,9 +24,7 @@ Designed all the way from scratch, the goal is to make flashcards much more inte
 
 ### This version
 
-The new color palettes are maintained by [@graves4336](https://github.com/graves4336). If you like them, please [star this repository](https://github.com/graves4336/anki-prettify-2.0) and [follow me on GitHub](https://github.com/graves4336). Donations are welcome too:
-
-<a href="https://www.buymeacoffee.com/graves4336"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=graves4336&button_colour=FFDD00&font_colour=000000&font_family=Bree&outline_colour=000000&coffee_colour=ffffff" alt="Buy me a coffee" /></a>
+The new color palettes are maintained by [@graves4336](https://github.com/graves4336). If you like them, please [star this repository](https://github.com/graves4336/anki-prettify-2.0) and [follow me on GitHub](https://github.com/graves4336).
 
 ### Original author
 
